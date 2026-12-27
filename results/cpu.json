@@ -1,0 +1,551 @@
+{
+  "torch": "2.8.0",
+  "platform": "Darwin",
+  "arch": "arm64",
+  "threads": 1,
+  "train_steps": 160,
+  "tokens": 96,
+  "repeats": 5,
+  "rows": [
+    {
+      "mode": "greedy",
+      "block": 0,
+      "median_ms": 41.147,
+      "mean_calls": 96.0,
+      "example": "{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool",
+      "samples": [
+        {
+          "seed": 0,
+          "calls": 96,
+          "ms": 41.055,
+          "accepted": 0,
+          "proposed": 0,
+          "rejections": 0,
+          "bonus": 96
+        },
+        {
+          "seed": 1,
+          "calls": 96,
+          "ms": 40.803,
+          "accepted": 0,
+          "proposed": 0,
+          "rejections": 0,
+          "bonus": 96
+        },
+        {
+          "seed": 2,
+          "calls": 96,
+          "ms": 41.568,
+          "accepted": 0,
+          "proposed": 0,
+          "rejections": 0,
+          "bonus": 96
+        },
+        {
+          "seed": 3,
+          "calls": 96,
+          "ms": 41.147,
+          "accepted": 0,
+          "proposed": 0,
+          "rejections": 0,
+          "bonus": 96
+        },
+        {
+          "seed": 4,
+          "calls": 96,
+          "ms": 41.368,
+          "accepted": 0,
+          "proposed": 0,
+          "rejections": 0,
+          "bonus": 96
+        }
+      ]
+    },
+    {
+      "mode": "greedy",
+      "block": 1,
+      "median_ms": 23.192,
+      "mean_calls": 50.0,
+      "example": "{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool",
+      "samples": [
+        {
+          "seed": 0,
+          "calls": 50,
+          "ms": 23.31,
+          "accepted": 47,
+          "proposed": 50,
+          "rejections": 3,
+          "bonus": 46
+        },
+        {
+          "seed": 1,
+          "calls": 50,
+          "ms": 23.35,
+          "accepted": 47,
+          "proposed": 50,
+          "rejections": 3,
+          "bonus": 46
+        },
+        {
+          "seed": 2,
+          "calls": 50,
+          "ms": 23.192,
+          "accepted": 47,
+          "proposed": 50,
+          "rejections": 3,
+          "bonus": 46
+        },
+        {
+          "seed": 3,
+          "calls": 50,
+          "ms": 23.098,
+          "accepted": 47,
+          "proposed": 50,
+          "rejections": 3,
+          "bonus": 46
+        },
+        {
+          "seed": 4,
+          "calls": 50,
+          "ms": 23.086,
+          "accepted": 47,
+          "proposed": 50,
+          "rejections": 3,
+          "bonus": 46
+        }
+      ]
+    },
+    {
+      "mode": "greedy",
+      "block": 2,
+      "median_ms": 17.724,
+      "mean_calls": 36.0,
+      "example": "{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool",
+      "samples": [
+        {
+          "seed": 0,
+          "calls": 36,
+          "ms": 17.817,
+          "accepted": 61,
+          "proposed": 71,
+          "rejections": 6,
+          "bonus": 29
+        },
+        {
+          "seed": 1,
+          "calls": 36,
+          "ms": 17.535,
+          "accepted": 61,
+          "proposed": 71,
+          "rejections": 6,
+          "bonus": 29
+        },
+        {
+          "seed": 2,
+          "calls": 36,
+          "ms": 17.745,
+          "accepted": 61,
+          "proposed": 71,
+          "rejections": 6,
+          "bonus": 29
+        },
+        {
+          "seed": 3,
+          "calls": 36,
+          "ms": 17.724,
+          "accepted": 61,
+          "proposed": 71,
+          "rejections": 6,
+          "bonus": 29
+        },
+        {
+          "seed": 4,
+          "calls": 36,
+          "ms": 17.623,
+          "accepted": 61,
+          "proposed": 71,
+          "rejections": 6,
+          "bonus": 29
+        }
+      ]
+    },
+    {
+      "mode": "greedy",
+      "block": 4,
+      "median_ms": 13.25,
+      "mean_calls": 24.0,
+      "example": "{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool",
+      "samples": [
+        {
+          "seed": 0,
+          "calls": 24,
+          "ms": 13.249,
+          "accepted": 73,
+          "proposed": 95,
+          "rejections": 6,
+          "bonus": 17
+        },
+        {
+          "seed": 1,
+          "calls": 24,
+          "ms": 13.25,
+          "accepted": 73,
+          "proposed": 95,
+          "rejections": 6,
+          "bonus": 17
+        },
+        {
+          "seed": 2,
+          "calls": 24,
+          "ms": 13.076,
+          "accepted": 73,
+          "proposed": 95,
+          "rejections": 6,
+          "bonus": 17
+        },
+        {
+          "seed": 3,
+          "calls": 24,
+          "ms": 13.336,
+          "accepted": 73,
+          "proposed": 95,
+          "rejections": 6,
+          "bonus": 17
+        },
+        {
+          "seed": 4,
+          "calls": 24,
+          "ms": 13.55,
+          "accepted": 73,
+          "proposed": 95,
+          "rejections": 6,
+          "bonus": 17
+        }
+      ]
+    },
+    {
+      "mode": "greedy",
+      "block": 8,
+      "median_ms": 8.672,
+      "mean_calls": 13.0,
+      "example": "{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool",
+      "samples": [
+        {
+          "seed": 0,
+          "calls": 13,
+          "ms": 8.673,
+          "accepted": 84,
+          "proposed": 100,
+          "rejections": 6,
+          "bonus": 6
+        },
+        {
+          "seed": 1,
+          "calls": 13,
+          "ms": 8.659,
+          "accepted": 84,
+          "proposed": 100,
+          "rejections": 6,
+          "bonus": 6
+        },
+        {
+          "seed": 2,
+          "calls": 13,
+          "ms": 8.672,
+          "accepted": 84,
+          "proposed": 100,
+          "rejections": 6,
+          "bonus": 6
+        },
+        {
+          "seed": 3,
+          "calls": 13,
+          "ms": 8.601,
+          "accepted": 84,
+          "proposed": 100,
+          "rejections": 6,
+          "bonus": 6
+        },
+        {
+          "seed": 4,
+          "calls": 13,
+          "ms": 8.848,
+          "accepted": 84,
+          "proposed": 100,
+          "rejections": 6,
+          "bonus": 6
+        }
+      ]
+    },
+    {
+      "mode": "sample",
+      "block": 0,
+      "median_ms": 40.361,
+      "mean_calls": 96.0,
+      "example": "{\"tool\":\"hotels\",\"zone\":\"north\"}\n{\"tool\":\"weather\",\"zone\":\"south\"}\n{\"tool\":\"weather\",\"zone\":\"south\"}\n{\"to",
+      "samples": [
+        {
+          "seed": 0,
+          "calls": 96,
+          "ms": 40.361,
+          "accepted": 0,
+          "proposed": 0,
+          "rejections": 0,
+          "bonus": 96
+        },
+        {
+          "seed": 1,
+          "calls": 96,
+          "ms": 40.797,
+          "accepted": 0,
+          "proposed": 0,
+          "rejections": 0,
+          "bonus": 96
+        },
+        {
+          "seed": 2,
+          "calls": 96,
+          "ms": 41.01,
+          "accepted": 0,
+          "proposed": 0,
+          "rejections": 0,
+          "bonus": 96
+        },
+        {
+          "seed": 3,
+          "calls": 96,
+          "ms": 39.9,
+          "accepted": 0,
+          "proposed": 0,
+          "rejections": 0,
+          "bonus": 96
+        },
+        {
+          "seed": 4,
+          "calls": 96,
+          "ms": 40.021,
+          "accepted": 0,
+          "proposed": 0,
+          "rejections": 0,
+          "bonus": 96
+        }
+      ]
+    },
+    {
+      "mode": "sample",
+      "block": 1,
+      "median_ms": 22.169,
+      "mean_calls": 49.2,
+      "example": "{\"tool\":\"hotels\",\"zone\":\"west\"}\n{\"tool\":\"north\"}\n{\"tool\":\"traffic\",\"zone\":\"south\"}\n{\"tool\":\"hotels\",\"zone",
+      "samples": [
+        {
+          "seed": 0,
+          "calls": 50,
+          "ms": 22.564,
+          "accepted": 47,
+          "proposed": 50,
+          "rejections": 3,
+          "bonus": 46
+        },
+        {
+          "seed": 1,
+          "calls": 49,
+          "ms": 21.835,
+          "accepted": 47,
+          "proposed": 49,
+          "rejections": 2,
+          "bonus": 47
+        },
+        {
+          "seed": 2,
+          "calls": 49,
+          "ms": 21.858,
+          "accepted": 47,
+          "proposed": 49,
+          "rejections": 2,
+          "bonus": 47
+        },
+        {
+          "seed": 3,
+          "calls": 49,
+          "ms": 22.169,
+          "accepted": 47,
+          "proposed": 49,
+          "rejections": 2,
+          "bonus": 47
+        },
+        {
+          "seed": 4,
+          "calls": 49,
+          "ms": 22.294,
+          "accepted": 48,
+          "proposed": 49,
+          "rejections": 1,
+          "bonus": 47
+        }
+      ]
+    },
+    {
+      "mode": "sample",
+      "block": 2,
+      "median_ms": 15.934,
+      "mean_calls": 33.6,
+      "example": "{\"tool\":\"hotels\",\"zone\":\"north\"}\n{\"tool\":\"hotels\",\"zone\":\"west\"}\n{\"tool\":\"weather\",\"zone\":\"east\"}\n{\"tool\"",
+      "samples": [
+        {
+          "seed": 0,
+          "calls": 32,
+          "ms": 15.593,
+          "accepted": 64,
+          "proposed": 64,
+          "rejections": 0,
+          "bonus": 32
+        },
+        {
+          "seed": 1,
+          "calls": 35,
+          "ms": 17.03,
+          "accepted": 61,
+          "proposed": 70,
+          "rejections": 5,
+          "bonus": 30
+        },
+        {
+          "seed": 2,
+          "calls": 34,
+          "ms": 16.593,
+          "accepted": 63,
+          "proposed": 67,
+          "rejections": 2,
+          "bonus": 31
+        },
+        {
+          "seed": 3,
+          "calls": 34,
+          "ms": 15.889,
+          "accepted": 63,
+          "proposed": 68,
+          "rejections": 3,
+          "bonus": 30
+        },
+        {
+          "seed": 4,
+          "calls": 33,
+          "ms": 15.934,
+          "accepted": 63,
+          "proposed": 66,
+          "rejections": 3,
+          "bonus": 30
+        }
+      ]
+    },
+    {
+      "mode": "sample",
+      "block": 4,
+      "median_ms": 11.316,
+      "mean_calls": 21.2,
+      "example": "{\"tool\":\"hotels\",\"zone\":\"west\"}\n{\"tool\":\"hotels\",\"zone\":\"west\"}\n{\"tool\":\"weather\",\"zone\":\"north\"}\n{\"tool\"",
+      "samples": [
+        {
+          "seed": 0,
+          "calls": 21,
+          "ms": 11.112,
+          "accepted": 75,
+          "proposed": 84,
+          "rejections": 3,
+          "bonus": 18
+        },
+        {
+          "seed": 1,
+          "calls": 21,
+          "ms": 11.302,
+          "accepted": 76,
+          "proposed": 83,
+          "rejections": 2,
+          "bonus": 18
+        },
+        {
+          "seed": 2,
+          "calls": 21,
+          "ms": 11.316,
+          "accepted": 76,
+          "proposed": 82,
+          "rejections": 3,
+          "bonus": 17
+        },
+        {
+          "seed": 3,
+          "calls": 23,
+          "ms": 12.511,
+          "accepted": 74,
+          "proposed": 90,
+          "rejections": 5,
+          "bonus": 17
+        },
+        {
+          "seed": 4,
+          "calls": 20,
+          "ms": 11.938,
+          "accepted": 77,
+          "proposed": 80,
+          "rejections": 3,
+          "bonus": 16
+        }
+      ]
+    },
+    {
+      "mode": "sample",
+      "block": 8,
+      "median_ms": 8.188,
+      "mean_calls": 12.6,
+      "example": "{\"tool\":\"hotels\",\"zone\":\"west\"}\n{\"tool\":\"traffic\",\"zone\":\"west\"}\n{\"tool\":\"hotels\",\"zone\":\"south\"}\n{\"tool\"",
+      "samples": [
+        {
+          "seed": 0,
+          "calls": 13,
+          "ms": 8.13,
+          "accepted": 84,
+          "proposed": 99,
+          "rejections": 5,
+          "bonus": 7
+        },
+        {
+          "seed": 1,
+          "calls": 13,
+          "ms": 8.311,
+          "accepted": 84,
+          "proposed": 103,
+          "rejections": 3,
+          "bonus": 9
+        },
+        {
+          "seed": 2,
+          "calls": 12,
+          "ms": 7.859,
+          "accepted": 85,
+          "proposed": 96,
+          "rejections": 2,
+          "bonus": 9
+        },
+        {
+          "seed": 3,
+          "calls": 13,
+          "ms": 8.188,
+          "accepted": 84,
+          "proposed": 100,
+          "rejections": 4,
+          "bonus": 8
+        },
+        {
+          "seed": 4,
+          "calls": 12,
+          "ms": 8.413,
+          "accepted": 85,
+          "proposed": 91,
+          "rejections": 1,
+          "bonus": 10
+        }
+      ]
+    }
+  ]
+}
